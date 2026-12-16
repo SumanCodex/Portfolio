@@ -1,5 +1,5 @@
 // Edit everything here. An empty url or email hides its link.
-export const me = { name: 'Suman Bhattacharya', email: '', github: 'https://github.com/SumanCodex', linkedin: '' }
+export const me = { name: 'Suman Bhattacharya', email: 'sumanbhattacharya.info@gmail.com', github: 'https://github.com/SumanCodex', linkedin: 'https://www.linkedin.com/in/sumancodex/' }
 export const about = [
   'I’m a first-year B.Tech Information Technology student at Jalpaiguri Government Engineering College, West Bengal (2026 – present).',
   'I like programming and understanding how technology works. I practise data structures, algorithms and competitive programming to get better at solving problems.',
@@ -9,9 +9,9 @@ export const skills = [
   { group: 'Languages', items: ['C', 'C++', 'Python', 'Luau'] },
   { group: 'Web', items: ['HTML', 'CSS', 'JavaScript'] },
   { group: 'Database', items: ['SQL'] },
-  { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Canva'] },
+  { group: 'Tools', items: ['Git', 'GitHub', 'VS-Code', 'Canva'] },
 ]
-export const experience = [{ company: 'MyStartupWave', role: 'Technical Research & Development Intern', period: 'One month, December 2026', status: 'Ongoing', text: 'Currently undertaking a Technical Research & Development internship.' }]
+export const experience = [{ company: 'MyStartupWave', role: 'Technical Research & Development Intern', period: '14 December 2026 - 15 January 2027 | 1 month', status: 'Ongoing', text: 'Currently undertaking a Technical Research & Development internship.' }]
 export const achievements = [
   { title: 'C++ Gold Badge', where: 'HackerRank', featured: true },
   { title: 'CSS Battle, 1st place', where: 'Sristi 2k26, JGEC’s annual technical fest'},

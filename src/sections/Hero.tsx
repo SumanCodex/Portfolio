@@ -13,7 +13,7 @@ export default function Hero() {
       </div>
       <div className="term">
         <div className="bar">● ● ● <span>suman@jgec: ~/portfolio</span></div>
-        <pre className="art" aria-hidden="true">{'  ┌─────────────┐\n  │  >_  S . B  │\n  └─────────────┘\n  01010011 01000010'}</pre>
+        <pre className="art" aria-hidden="true">{'┌─────────────┐\n│  >_  S . B  │\n└─────────────┘\n01010011 01000010'}</pre>
         {lines.map(([c, o]) => <div key={c}><p>suman@jgec:~$ <b>{c}</b></p><p className="muted">&gt; {o}</p></div>)}
         <p>suman@jgec:~$ <i className="cursor" /></p>
         <Link url={me.github}>github.com/SumanCodex</Link>
