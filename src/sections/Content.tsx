@@ -6,7 +6,7 @@ export default function Content() {
     <Section id="stack" n={2} title="What I work with."><div className="grid">{d.skills.map(s => <article key={s.group}><h4>{s.group}</h4><p className="mono">{s.items.join(' · ')}</p></article>)}</div></Section>
     <Section id="experience" n={3} title="Where I’m learning now.">{d.experience.map(e => <div className="time" key={e.company}><p className="mono">{e.period}<br /><b>● {e.status}</b></p><div><h3>{e.company}</h3><p>{e.role}</p><p className="muted">{e.text}</p></div></div>)}</Section>
     <Section id="achievements" n={4} title="Milestones so far."><div className="grid">{d.achievements.map(a => <article key={a.title} className={a.featured ? 'featured' : ''}><h3>{a.title}</h3><p className="muted">{a.where}</p></article>)}</div></Section>
-    <Section id="profiles" n={5} title="Where I code. Where I learn.">
+    <Section id="profiles" n={5} title="Where I Code & Learn.">
       <div className="grid three">{d.primary.map(p => <article key={p.name}><h3>{p.name}</h3><p className="muted">{p.text}</p><Link url={p.url}>Profile</Link></article>)}</div>
       <ul className="tags">{d.others.map(p => <li key={p.name}>{p.url ? <Link url={p.url}>{p.name}</Link> : p.name}</li>)}</ul>
     </Section>
