@@ -11,7 +11,7 @@ export const skills = [
   { group: 'Database', items: ['SQL'] },
   { group: 'Tools', items: ['Git', 'GitHub', 'VS-Code', 'Canva'] },
 ]
-export const experience = [{ company: 'MyStartupWave', role: 'Technical Research & Development Intern', period: '14 December 2026 - 15 January 2027 | 1 month', status: 'Ongoing', text: 'Currently undertaking a Technical Research & Development internship.' }]
+export const experience = [{ company: 'MyStartupWave', role: 'Technical Research & Development Intern', period: '14 Dec 2026 - 15 Jan 2027 | 1 month', status: 'Ongoing', text: 'Currently undertaking a Technical Research & Development internship.'}]
 export const achievements = [
   { title: 'C++ Gold Badge', where: 'HackerRank', featured: true },
   { title: 'CSS Battle, 1st place', where: 'Sristi 2k26, JGEC’s annual technical fest'},
@@ -24,7 +24,14 @@ export const primary = [
   { name: 'LeetCode', text: 'Data structures and algorithms practice.', url: 'https://leetcode.com/u/sumancodex/' },
   { name: 'CodeChef', text: 'Competitive programming practice.', url: 'https://www.codechef.com/users/sumancodex' },
 ]
-export const others = ['GeeksforGeeks', 'HackerRank', 'takeUforward', 'Codefolio', 'CSS Battle', 'Unstop'].map(name => ({ name, url: '' }))
+export const others = [
+  { name: 'GeeksforGeeks', url: 'https://www.geeksforgeeks.org/sumancodex' },
+  { name: 'HackerRank', url: 'https://www.hackerrank.com/sumancodex' },
+  { name: 'takeUforward', url: 'https://takeuforward.org/profile/sumancodex' },
+  { name: 'Codefolio', url: 'https://codolio.com/profile/sumancodex' },
+  { name: 'CSS Battle', url: 'https://cssbattle.dev/player/sumancodex' },
+  { name: 'Unstop', url: 'https://unstop.com/u/sumanbha15886' }
+];
 export const projects: { name: string; text: string; stack: string; url: string }[] = []
 export const certificates = [
   { name: 'Python (Basic)', issuer: 'HackerRank', category: 'Programming', url: 'https://www.hackerrank.com/certificates/iframe/b2ce4c4e72fa' },
