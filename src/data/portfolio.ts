@@ -1,0 +1,32 @@
+// Edit everything here. An empty url or email hides its link.
+export const me = { name: 'Suman Bhattacharya', email: '', github: 'https://github.com/SumanCodex', linkedin: '' }
+export const about = [
+  'I’m a first-year B.Tech Information Technology student at Jalpaiguri Government Engineering College, West Bengal (2026 – present).',
+  'I like programming and understanding how technology works. I practise data structures, algorithms and competitive programming to get better at solving problems.',
+  'I’m currently also a Technical Research & Development intern at MyStartupWave.',
+]
+export const skills = [
+  { group: 'Languages', items: ['C', 'C++', 'Python', 'Luau'] },
+  { group: 'Web', items: ['HTML', 'CSS', 'JavaScript'] },
+  { group: 'Database', items: ['SQL'] },
+  { group: 'Tools', items: ['Git', 'GitHub', 'VS Code', 'Canva'] },
+]
+export const experience = [{ company: 'MyStartupWave', role: 'Technical Research & Development Intern', period: 'One month, December 2026', status: 'Ongoing', text: 'Currently undertaking a Technical Research & Development internship.' }]
+export const achievements = [
+  { title: 'C++ Gold Badge', where: 'HackerRank', featured: true },
+  { title: 'CSS Battle, 1st place', where: 'Sristi 2k26, JGEC’s annual technical fest'},
+  { title: 'Best 1st Year Team', where: 'J-ICPC, Sristi 2k26' },
+  { title: '900 max rating', where: 'Codeforces' },
+  { title: '40 problems solved', where: 'Leetcode' },
+]
+export const primary = [
+  { name: 'Codeforces', text: 'Contests and problem solving.', url: 'https://codeforces.com/profile/sumancodex' },
+  { name: 'LeetCode', text: 'Data structures and algorithms practice.', url: 'https://leetcode.com/u/sumancodex/' },
+  { name: 'CodeChef', text: 'Competitive programming practice.', url: 'https://www.codechef.com/users/sumancodex' },
+]
+export const others = ['GeeksforGeeks', 'HackerRank', 'takeUforward', 'Codefolio', 'CSS Battle', 'Unstop'].map(name => ({ name, url: '' }))
+export const projects: { name: string; text: string; stack: string; url: string }[] = []
+export const certificates = [
+  { name: 'Python (Basic)', issuer: 'HackerRank', category: 'Programming', url: 'https://www.hackerrank.com/certificates/iframe/b2ce4c4e72fa' },
+  { name: 'CSS (Basic)', issuer: 'HackerRank', category: 'Web Dev', url: 'https://www.hackerrank.com/certificates/iframe/29242acf90d3' },
+]
