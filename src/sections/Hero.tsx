@@ -1,7 +1,7 @@
 import { me } from '../data/portfolio'
 import { Link } from '../components/ui'
 const lines = [['whoami', 'Information Technology Undergraduate.'], ['current_focus', 'C++ / DSA / Competitive Programming.'], ['status', 'Learning. Practising. Exploring.']]
-const stats = [['900', 'Codeforces Max Rating'], ['100+', 'DSA Questions Solved'], ['04', 'Programming Languages'], ['∞', 'Curiosity, Always On']]
+const stats = [['995', 'Codeforces Max Rating'], ['100+', 'DSA Questions Solved'], ['04', 'Programming Languages'], ['∞', 'Curiosity, Always On']]
 export default function Hero() {
   return <>
     <div className="hero">

@@ -16,8 +16,8 @@ export const achievements = [
   { title: 'C++ Gold Badge', where: 'HackerRank', featured: true },
   { title: 'CSS Battle, 1st place', where: 'Sristi 2k26, JGEC’s annual technical fest'},
   { title: 'Best 1st Year Team', where: 'J-ICPC, Sristi 2k26' },
-  { title: '900 max rating', where: 'Codeforces' },
-  { title: '40 problems solved', where: 'Leetcode' },
+  { title: '995 max rating', where: 'Codeforces' },
+  { title: '60 problems solved', where: 'Leetcode' },
 ]
 export const primary = [
   { name: 'Codeforces', text: 'Contests and problem solving.', url: 'https://codeforces.com/profile/sumancodex' },
