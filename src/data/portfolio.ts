@@ -33,8 +33,7 @@ export const others = [
   { name: 'Unstop', url: 'https://unstop.com/u/sumanbha15886' }
 ];
 export const projects = [
-  { name: 'Engagement Rate Dashboard', text: 'Engagement Rate Dashboard where user have to input their posts like, share, comment, reach and this will show the best performing video by calculating Engagement Rate for each video.', stack: 'HTML, CSS, JS', url: 'https://sumancodex.github.io/Engagement-Rate-Dashboard/' },
-  { name: 'Fucking Website', text: '...', stack: 'HTML, CSS, JS', url: 'https://sumancodex.github.io/Engagement-Rate-Dashboard/' }
+  { name: 'Engagement Rate Dashboard', text: 'Engagement Rate Dashboard where user have to input their posts like, share, comment, reach and this will show the best performing video by calculating Engagement Rate for each video.', stack: 'HTML, CSS, JS', url: 'https://sumancodex.github.io/Engagement-Rate-Dashboard/' }
 ]
 export const certificates = [
   { name: 'Python (Basic)', issuer: 'HackerRank', category: 'Programming', url: 'https://www.hackerrank.com/certificates/iframe/b2ce4c4e72fa' },
